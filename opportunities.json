@@ -1,8 +1,23 @@
 {
-  "analyzed_at": "2026-12-01T03:24:15.718952+00:00",
-  "total_posts": 28,
+  "analyzed_at": "2026-12-02T03:37:35.515084+00:00",
+  "total_posts": 24,
   "opportunities": [],
   "all_results": [
+    {
+      "title": "Ask HN: Is Copilot in Outlook uniquely bad?",
+      "url": "https://news.ycombinator.com/item?id=50713854",
+      "score": 24,
+      "signals": {
+        "problem": [
+          "annoying",
+          "can't"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
     {
       "title": "Advice buying local AI machine",
       "url": "https://news.ycombinator.com/item?id=50708743",
@@ -46,14 +61,70 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Am I the only one whose AI hype is cooling down a lot?",
-      "url": "https://news.ycombinator.com/item?id=50633601",
-      "score": 12,
-      "signals": {
-        "problem": [
-          "problem with"
-        ]
-      },
+      "title": "Ask HN: Who is hiring? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50716606",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Tell HN: It's not just Claude, Codex (6.2-Astra Ultra) is also sabotaging work",
+      "url": "https://news.ycombinator.com/item?id=50722618",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": true,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Did social media kill personal spaces on the internet?",
+      "url": "https://news.ycombinator.com/item?id=50721503",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ahrefs switched to DR4 today: 183 of 212 startup directories lost rating",
+      "url": "https://news.ycombinator.com/item?id=50721327",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: How do independent engineers make a living from open-source work?",
+      "url": "https://news.ycombinator.com/item?id=50713247",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Tell HN: CA starts sales tax on SaaS in 2027",
+      "url": "https://news.ycombinator.com/item?id=50721120",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": true,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: What long-running tasks do you let your AI machines work on?",
+      "url": "https://news.ycombinator.com/item?id=50715571",
+      "score": 0,
+      "signals": {},
       "context_signals": [],
       "excluded": false,
       "potential_opportunity": false,
@@ -62,76 +133,6 @@
     {
       "title": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?",
       "url": "https://news.ycombinator.com/item?id=50695664",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: When do you find it sane to delegate to AI?",
-      "url": "https://news.ycombinator.com/item?id=50704008",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: What would make ads on a web site more tolerable?",
-      "url": "https://news.ycombinator.com/item?id=50702010",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: What cool smart home integrations do you have?",
-      "url": "https://news.ycombinator.com/item?id=50707370",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: How can you prepare for the coming security apocalypse?",
-      "url": "https://news.ycombinator.com/item?id=50699399",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: If 2048-bit RSA were cracked, what would be the consequences?",
-      "url": "https://news.ycombinator.com/item?id=50692790",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Founders who shut down a company, what did you do with the code?",
-      "url": "https://news.ycombinator.com/item?id=50695351",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Why bother with new programming languages?",
-      "url": "https://news.ycombinator.com/item?id=50684981",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -150,6 +151,26 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
+      "title": "Ask HN: If 2048-bit RSA were cracked, what would be the consequences?",
+      "url": "https://news.ycombinator.com/item?id=50692790",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: When do you find it sane to delegate to AI?",
+      "url": "https://news.ycombinator.com/item?id=50704008",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
       "title": "Ask HN: Is RSA in Jeopardy?",
       "url": "https://news.ycombinator.com/item?id=50645915",
       "score": 0,
@@ -160,18 +181,38 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
-      "url": "https://news.ycombinator.com/item?id=50685061",
+      "title": "Ask HN: What would make ads on a web site more tolerable?",
+      "url": "https://news.ycombinator.com/item?id=50702010",
       "score": 0,
       "signals": {},
       "context_signals": [],
-      "excluded": true,
+      "excluded": false,
       "potential_opportunity": false,
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "DNS Made Easy: Reset Your Password and Generate New API Keys",
-      "url": "https://news.ycombinator.com/item?id=50691784",
+      "title": "Ask HN: How can you prepare for the coming security apocalypse?",
+      "url": "https://news.ycombinator.com/item?id=50699399",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Why bother with new programming languages?",
+      "url": "https://news.ycombinator.com/item?id=50684981",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: What cool smart home integrations do you have?",
+      "url": "https://news.ycombinator.com/item?id=50707370",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -200,98 +241,18 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Who is still worried about copyright issues with AI generated code?",
-      "url": "https://news.ycombinator.com/item?id=50678283",
+      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+      "url": "https://news.ycombinator.com/item?id=50685061",
       "score": 0,
       "signals": {},
       "context_signals": [],
-      "excluded": false,
+      "excluded": true,
       "potential_opportunity": false,
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Why does Claude have a 4 hour limit?",
-      "url": "https://news.ycombinator.com/item?id=50687151",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Why haven't LLMs made any CS breakthroughs?",
-      "url": "https://news.ycombinator.com/item?id=50680919",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "If you're doing Monte Carlo try Knuth LGC",
-      "url": "https://news.ycombinator.com/item?id=50674351",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Is anyone using Gemini Live (3.8) in scaled production",
-      "url": "https://news.ycombinator.com/item?id=50677377",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Is ChatGPT output format for chats purposely nerfed?",
-      "url": "https://news.ycombinator.com/item?id=50684017",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: What would you do at your company if RSA rumor comes out true?",
-      "url": "https://news.ycombinator.com/item?id=50695969",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: How do you find meaning of life at 41?",
-      "url": "https://news.ycombinator.com/item?id=50657957",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: How do you handle corporate life?",
-      "url": "https://news.ycombinator.com/item?id=50653499",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Users asking to remove their commits under GDPR",
-      "url": "https://news.ycombinator.com/item?id=50672053",
+      "title": "Ask HN: Founders who shut down a company, what did you do with the code?",
+      "url": "https://news.ycombinator.com/item?id=50695351",
       "score": 0,
       "signals": {},
       "context_signals": [],
