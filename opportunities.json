@@ -1,8 +1,25 @@
 {
-  "analyzed_at": "2026-12-05T02:37:30.099657+00:00",
+  "analyzed_at": "2026-12-06T02:24:43.042378+00:00",
   "total_posts": 30,
   "opportunities": [],
   "all_results": [
+    {
+      "title": "Ask HN: Where to Pivot from Here?",
+      "url": "https://news.ycombinator.com/item?id=50776299",
+      "score": 22,
+      "signals": {
+        "problem": [
+          "cannot"
+        ],
+        "solution_search": [
+          "looking for"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
     {
       "title": "Ask HN: Freelance Programmers – Where are you pivoting?",
       "url": "https://news.ycombinator.com/item?id=50748198",
@@ -32,6 +49,20 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
+      "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+      "url": "https://news.ycombinator.com/item?id=50773852",
+      "score": 10,
+      "signals": {
+        "solution_search": [
+          "how do i"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
       "title": "Ask HN: Who wants to be hired? (December 2026)",
       "url": "https://news.ycombinator.com/item?id=50716605",
       "score": 10,
@@ -46,42 +77,60 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: How to present my work (Internet and Software) to 3rd graders?",
-      "url": "https://news.ycombinator.com/item?id=50754434",
-      "score": 10,
-      "signals": {
-        "solution_search": [
-          "how can i"
-        ]
-      },
+      "title": "Ask HN: Retro computers had BASIC. Should modern computers boot into AI?",
+      "url": "https://news.ycombinator.com/item?id=50779744",
+      "score": 0,
+      "signals": {},
       "context_signals": [],
       "excluded": false,
       "potential_opportunity": false,
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: What are you using for an IDE these days?",
-      "url": "https://news.ycombinator.com/item?id=50752017",
-      "score": 10,
-      "signals": {
-        "solution_search": [
-          "looking for"
-        ]
-      },
+      "title": "Ask HN: When generating TLS certs is genrsa -aes256 ok?",
+      "url": "https://news.ycombinator.com/item?id=50779096",
+      "score": 0,
+      "signals": {},
       "context_signals": [],
       "excluded": false,
       "potential_opportunity": false,
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Best way to process a YouTube video/playlist on your website?",
-      "url": "https://news.ycombinator.com/item?id=50724817",
-      "score": 10,
-      "signals": {
-        "solution_search": [
-          "how do i"
-        ]
-      },
+      "title": "Browser After Arc",
+      "url": "https://news.ycombinator.com/item?id=50777453",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Buy a physical security key now, or wait for post-quantum versions?",
+      "url": "https://news.ycombinator.com/item?id=50778033",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: 0 to 1 Market Research",
+      "url": "https://news.ycombinator.com/item?id=50776204",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "What if Bitcoin got cracked and nothing replaced it? It just went away.",
+      "url": "https://news.ycombinator.com/item?id=50773466",
+      "score": 0,
+      "signals": {},
       "context_signals": [],
       "excluded": false,
       "potential_opportunity": false,
@@ -98,8 +147,52 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Did Your Agent Escape?",
-      "url": "https://news.ycombinator.com/item?id=50768327",
+      "title": "Tell HN: Main/master debacle still hurts 7 years later",
+      "url": "https://news.ycombinator.com/item?id=50775530",
+      "score": 0,
+      "signals": {
+        "repeat": [
+          "every day"
+        ]
+      },
+      "context_signals": [],
+      "excluded": true,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Who is hiring? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50716606",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Tell HN: Alan Kay's domain, squeakland.org, redirects to a suspicious website",
+      "url": "https://news.ycombinator.com/item?id=50775153",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": true,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "The New York Times is shutting down their API",
+      "url": "https://news.ycombinator.com/item?id=50736332",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: AI was supposed to give us time to think, do you have it?",
+      "url": "https://news.ycombinator.com/item?id=50775759",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -118,8 +211,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Who is hiring? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50716606",
+      "title": "Ask HN: Why aren't we also seeing major AI breakthroughs from Chinese models?",
+      "url": "https://news.ycombinator.com/item?id=50776838",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -128,18 +221,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Will we need gyms for our brains in the age of AI?",
-      "url": "https://news.ycombinator.com/item?id=50763837",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "The New York Times is shutting down their API",
-      "url": "https://news.ycombinator.com/item?id=50736332",
+      "title": "Ask HN: Did Your Agent Escape?",
+      "url": "https://news.ycombinator.com/item?id=50768327",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -168,16 +251,6 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Why are so many of the 'new' posts so quickly [dead] these days?",
-      "url": "https://news.ycombinator.com/item?id=50757609",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
       "title": "Tell HN: The next frontier in AI is making it sound like a normal person",
       "url": "https://news.ycombinator.com/item?id=50757067",
       "score": 0,
@@ -193,18 +266,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Tell HN: Cloudflare added spending limit (finally)",
-      "url": "https://news.ycombinator.com/item?id=50742959",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": true,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "A Breadth-First Search for Industry Problems Worth Solving (Retail Edition)",
-      "url": "https://news.ycombinator.com/item?id=50730078",
+      "title": "Ask HN: Will we need gyms for our brains in the age of AI?",
+      "url": "https://news.ycombinator.com/item?id=50763837",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -213,18 +276,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Has AI changed what your team is willing to self-host at work?",
-      "url": "https://news.ycombinator.com/item?id=50750766",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Tell HN: It's not just Claude, Codex (6.2-Astra Ultra) is also sabotaging work",
-      "url": "https://news.ycombinator.com/item?id=50722618",
+      "title": "Tell HN: This Quarter saw the highest 'Who Wants To Be Hired' comments",
+      "url": "https://news.ycombinator.com/item?id=50756320",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -233,8 +286,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: What if all banking records vanished worldwide?",
-      "url": "https://news.ycombinator.com/item?id=50749099",
+      "title": "Ask HN: Why are so many of the 'new' posts so quickly [dead] these days?",
+      "url": "https://news.ycombinator.com/item?id=50757609",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -253,8 +306,18 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Is AI changing your writing process",
-      "url": "https://news.ycombinator.com/item?id=50748315",
+      "title": "Tell HN: It's not just Claude, Codex (6.2-Astra Ultra) is also sabotaging work",
+      "url": "https://news.ycombinator.com/item?id=50722618",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": true,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "A Breadth-First Search for Industry Problems Worth Solving (Retail Edition)",
+      "url": "https://news.ycombinator.com/item?id=50730078",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -263,72 +326,12 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Claude Opus 5.5 keeps rejecting formalizing Epicurus' god, why?",
-      "url": "https://news.ycombinator.com/item?id=50747126",
+      "title": "Tell HN: Cloudflare added spending limit (finally)",
+      "url": "https://news.ycombinator.com/item?id=50742959",
       "score": 0,
       "signals": {},
       "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Experiences Leaving School to Build?",
-      "url": "https://news.ycombinator.com/item?id=50745318",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Do AI companies want an AI pause/slowdown for selfish reasons?",
-      "url": "https://news.ycombinator.com/item?id=50737681",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Could I make a better Minecraft proxy than Velocity?",
-      "url": "https://news.ycombinator.com/item?id=50735882",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Did social media kill personal spaces on the internet?",
-      "url": "https://news.ycombinator.com/item?id=50721503",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: How to make my GrokBot chat to wife's Muse (Instict etc.)?",
-      "url": "https://news.ycombinator.com/item?id=50733599",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Delete storage from sites you don't want storing a lot",
-      "url": "https://news.ycombinator.com/item?id=50741972",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
+      "excluded": true,
       "potential_opportunity": false,
       "assessment": "keyword-based lead; not validated demand"
     }
