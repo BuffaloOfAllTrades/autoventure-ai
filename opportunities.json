@@ -1,48 +1,8 @@
 {
-  "analyzed_at": "2026-12-10T03:07:59.074384+00:00",
+  "analyzed_at": "2026-12-11T03:01:23.489956+00:00",
   "total_posts": 30,
   "opportunities": [],
   "all_results": [
-    {
-      "title": "Ask HN: Have you given up on privacy to use AI?",
-      "url": "https://news.ycombinator.com/item?id=50814983",
-      "score": 40,
-      "signals": {
-        "problem": [
-          "cannot"
-        ],
-        "payment": [
-          "pay for"
-        ],
-        "repeat": [
-          "every week"
-        ]
-      },
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Feeling stuck as a senior dev in the AI era",
-      "url": "https://news.ycombinator.com/item?id=50808488",
-      "score": 30,
-      "signals": {
-        "problem": [
-          "can't"
-        ],
-        "solution_search": [
-          "alternative to"
-        ],
-        "repeat": [
-          "constantly"
-        ]
-      },
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
     {
       "title": "Ask HN: Is there a real need for agentic transactions?",
       "url": "https://news.ycombinator.com/item?id=50796130",
@@ -75,20 +35,6 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: I'm burned out",
-      "url": "https://news.ycombinator.com/item?id=50808749",
-      "score": 12,
-      "signals": {
-        "problem": [
-          "can't"
-        ]
-      },
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
       "title": "Ask HN: Is learning a waste of time?",
       "url": "https://news.ycombinator.com/item?id=50797973",
       "score": 12,
@@ -103,40 +49,26 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "score": 12,
+      "signals": {
+        "problem": [
+          "can't"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
       "title": "Ask HN: Losing hope of being employed again – is this our future now?",
       "url": "https://news.ycombinator.com/item?id=50812281",
       "score": 12,
       "signals": {
         "problem": [
           "can't"
-        ]
-      },
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: When will SSNs be deprecated",
-      "url": "https://news.ycombinator.com/item?id=50811640",
-      "score": 12,
-      "signals": {
-        "problem": [
-          "can't"
-        ]
-      },
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Software is music, what is a live concert?",
-      "url": "https://news.ycombinator.com/item?id=50807715",
-      "score": 12,
-      "signals": {
-        "problem": [
-          "hard to"
         ]
       },
       "context_signals": [],
@@ -185,16 +117,32 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
-      "url": "https://news.ycombinator.com/item?id=50773852",
-      "score": 10,
-      "signals": {
-        "solution_search": [
-          "how do i"
-        ]
-      },
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "url": "https://news.ycombinator.com/item?id=50840177",
+      "score": 0,
+      "signals": {},
       "context_signals": [],
       "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "GitHub – Dec 10th 2026 outage",
+      "url": "https://news.ycombinator.com/item?id=50839855",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Tell HN: Kagi Assistant Morphs into Assistant and Playground",
+      "url": "https://news.ycombinator.com/item?id=50843707",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": true,
       "potential_opportunity": false,
       "assessment": "keyword-based lead; not validated demand"
     },
@@ -219,6 +167,16 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
+      "title": "Ask HN: Is \"automating science via AI\" just code for curing aging?",
+      "url": "https://news.ycombinator.com/item?id=50839323",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
       "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "url": "https://news.ycombinator.com/item?id=50796504",
       "score": 0,
@@ -229,8 +187,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Is there is any open source Hacker News alternative?",
-      "url": "https://news.ycombinator.com/item?id=50826155",
+      "title": "What's the most unethical use of AI you've seen that's still 100% legal?",
+      "url": "https://news.ycombinator.com/item?id=50842911",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -239,8 +197,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Why do I see so many secure connection warnings?",
-      "url": "https://news.ycombinator.com/item?id=50829644",
+      "title": "Ask HN: Will next-gen models need to RL on theory of mind of other models",
+      "url": "https://news.ycombinator.com/item?id=50843208",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -259,8 +217,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: How would you verify a developer's skills in the age of AI?",
-      "url": "https://news.ycombinator.com/item?id=50821360",
+      "title": "Ask HN: Is there is any open source Hacker News alternative?",
+      "url": "https://news.ycombinator.com/item?id=50826155",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -279,8 +237,38 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Anthropic donors backed senators who questioned Jensen Huang",
-      "url": "https://news.ycombinator.com/item?id=50808699",
+      "title": "Ask HN: How would you verify a developer's skills in the age of AI?",
+      "url": "https://news.ycombinator.com/item?id=50821360",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Where Is the AI Productivity?",
+      "url": "https://news.ycombinator.com/item?id=50835699",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Are Hash Algorithms Compromised?",
+      "url": "https://news.ycombinator.com/item?id=50831808",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Who owns my AI data",
+      "url": "https://news.ycombinator.com/item?id=50833546",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -299,26 +287,6 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Will AI lead to a redesign of programming languages and compilers?",
-      "url": "https://news.ycombinator.com/item?id=50810446",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "JD Vance openly states his support for open source AI",
-      "url": "https://news.ycombinator.com/item?id=50809930",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
       "title": "Ask HN: Who is hiring? (December 2026)",
       "url": "https://news.ycombinator.com/item?id=50716606",
       "score": 0,
@@ -329,8 +297,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Has anyone made an LLM with pre-2008 internet could rediscover Bitcoin",
-      "url": "https://news.ycombinator.com/item?id=50810861",
+      "title": "A Free Cobalt Instance",
+      "url": "https://news.ycombinator.com/item?id=50831570",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -339,8 +307,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "The only thing safe in the world is the Epstein files",
-      "url": "https://news.ycombinator.com/item?id=50819100",
+      "title": "Rejected by Amazon, Google, Microsoft. Started my own startup, it failed",
+      "url": "https://news.ycombinator.com/item?id=50830199",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -349,8 +317,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Is it a good move to make your app free?",
-      "url": "https://news.ycombinator.com/item?id=50815669",
+      "title": "Anthropic donors backed senators who questioned Jensen Huang",
+      "url": "https://news.ycombinator.com/item?id=50808699",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -359,8 +327,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: What are you changing in your setup after the NSA PQC advisory?",
-      "url": "https://news.ycombinator.com/item?id=50806181",
+      "title": "Why do I see so many secure connection warnings?",
+      "url": "https://news.ycombinator.com/item?id=50829644",
       "score": 0,
       "signals": {},
       "context_signals": [],
