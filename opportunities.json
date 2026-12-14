@@ -1,5 +1,5 @@
 {
-  "analyzed_at": "2026-12-13T03:05:04.507467+00:00",
+  "analyzed_at": "2026-12-14T03:03:00.470108+00:00",
   "total_posts": 30,
   "opportunities": [],
   "all_results": [
@@ -19,40 +19,12 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: What's Going on with ChatGPT MCP, Plugins, Apps, etc.?",
-      "url": "https://news.ycombinator.com/item?id=50869595",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50878976",
       "score": 12,
       "signals": {
         "problem": [
-          "can't"
-        ]
-      },
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Stationary Waymos Do Not Supply Data To Google Maps Journey Times",
-      "url": "https://news.ycombinator.com/item?id=50866559",
-      "score": 12,
-      "signals": {
-        "problem": [
-          "can't"
-        ]
-      },
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: What are the best resources/examples for writing well?",
-      "url": "https://news.ycombinator.com/item?id=50820868",
-      "score": 12,
-      "signals": {
-        "problem": [
-          "hard to"
+          "struggle"
         ]
       },
       "context_signals": [],
@@ -75,6 +47,20 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "score": 12,
+      "signals": {
+        "problem": [
+          "hard to"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
       "title": "Ask HN: I'm burned out",
       "url": "https://news.ycombinator.com/item?id=50808749",
       "score": 12,
@@ -89,22 +75,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Why did Anthropic loose touch?",
-      "url": "https://news.ycombinator.com/item?id=50870618",
-      "score": 12,
-      "signals": {
-        "problem": [
-          "cannot"
-        ]
-      },
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Nitter.click operator: Elon found a way to shut down all Nitter servers for now",
-      "url": "https://news.ycombinator.com/item?id=50865535",
+      "title": "Stationary Waymos Do Not Supply Data To Google Maps Journey Times",
+      "url": "https://news.ycombinator.com/item?id=50866559",
       "score": 12,
       "signals": {
         "problem": [
@@ -143,14 +115,54 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Nearly 1k job applications and zero interviews. What should I change?",
-      "url": "https://news.ycombinator.com/item?id=50864537",
-      "score": 10,
+      "title": "Ask HN: How do you use LLMs to write code without losing your mental model?",
+      "url": "https://news.ycombinator.com/item?id=50879366",
+      "score": 8,
       "signals": {
-        "solution_search": [
-          "looking for"
+        "repeat": [
+          "manually"
         ]
       },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Best podcasts of 2026?",
+      "url": "https://news.ycombinator.com/item?id=50876124",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: How to measure what a token-saving tool saves?",
+      "url": "https://news.ycombinator.com/item?id=50874373",
+      "score": 0,
+      "signals": {},
       "context_signals": [],
       "excluded": false,
       "potential_opportunity": false,
@@ -167,8 +179,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: How unsafe are old devices?",
-      "url": "https://news.ycombinator.com/item?id=50869932",
+      "title": "Ask HN: What are you working on without AI? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50883203",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -187,8 +199,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Would knowing the interview process upfront change where you apply?",
-      "url": "https://news.ycombinator.com/item?id=50869529",
+      "title": "Ask HN: What IDE are you using?",
+      "url": "https://news.ycombinator.com/item?id=50883318",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -197,8 +209,28 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Programmers who learnt math later, how did you do it?",
-      "url": "https://news.ycombinator.com/item?id=50866101",
+      "title": "Ask HN: How unsafe are old devices?",
+      "url": "https://news.ycombinator.com/item?id=50869932",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
+      "url": "https://news.ycombinator.com/item?id=50879332",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -227,28 +259,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "One-shot fifteen minute game creation as an AI benchmark",
-      "url": "https://news.ycombinator.com/item?id=50864361",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Thank You HN: Six Years of Mathematics",
-      "url": "https://news.ycombinator.com/item?id=50798828",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-      "url": "https://news.ycombinator.com/item?id=50840177",
+      "title": "Ask HN: Would knowing the interview process upfront change where you apply?",
+      "url": "https://news.ycombinator.com/item?id=50869529",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -267,6 +279,46 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "url": "https://news.ycombinator.com/item?id=50840177",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Programmers who learnt math later, how did you do it?",
+      "url": "https://news.ycombinator.com/item?id=50866101",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Should I switch Cursor plans?",
+      "url": "https://news.ycombinator.com/item?id=50881090",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "url": "https://news.ycombinator.com/item?id=50864361",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
       "title": "Dark Mode for HN (Request)",
       "url": "https://news.ycombinator.com/item?id=50856923",
       "score": 0,
@@ -277,68 +329,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: What is missing with AI? AI sucks",
-      "url": "https://news.ycombinator.com/item?id=50867372",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Can I have your IP address please?",
-      "url": "https://news.ycombinator.com/item?id=50866431",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Fixing bugs in AI era",
-      "url": "https://news.ycombinator.com/item?id=50866351",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
       "title": "Ask HN: Parents of HN, how do you guide your kids into digital life?",
       "url": "https://news.ycombinator.com/item?id=50852567",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Run AI locally on PCs with limited RAM, even without a dedicated GPU",
-      "url": "https://news.ycombinator.com/item?id=50863889",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: I've noticed a sudden uptick in change in privacy policies",
-      "url": "https://news.ycombinator.com/item?id=50861423",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "GitHub – Dec 10th 2026 outage",
-      "url": "https://news.ycombinator.com/item?id=50839855",
       "score": 0,
       "signals": {},
       "context_signals": [],
