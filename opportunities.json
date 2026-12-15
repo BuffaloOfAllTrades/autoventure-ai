@@ -1,5 +1,5 @@
 {
-  "analyzed_at": "2026-12-14T03:03:00.470108+00:00",
+  "analyzed_at": "2026-12-15T03:00:58.423434+00:00",
   "total_posts": 30,
   "opportunities": [],
   "all_results": [
@@ -11,6 +11,64 @@
         "payment": [
           "subscription",
           "bought"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Alternatives to cost-surging DreamHost",
+      "url": "https://news.ycombinator.com/item?id=50897756",
+      "score": 20,
+      "signals": {
+        "solution_search": [
+          "looking for"
+        ]
+      },
+      "context_signals": [
+        "my files"
+      ],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Why is there no open, agent-native phone OS yet?",
+      "url": "https://news.ycombinator.com/item?id=50889455",
+      "score": 12,
+      "signals": {
+        "problem": [
+          "can't"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: What piece of 20th century analog gear still outperforms digital repros?",
+      "url": "https://news.ycombinator.com/item?id=50889903",
+      "score": 12,
+      "signals": {
+        "problem": [
+          "difficult"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Why are there no more unforgetable movies?",
+      "url": "https://news.ycombinator.com/item?id=50897668",
+      "score": 12,
+      "signals": {
+        "problem": [
+          "can't"
         ]
       },
       "context_signals": [],
@@ -33,80 +91,12 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Is learning a waste of time?",
-      "url": "https://news.ycombinator.com/item?id=50797973",
-      "score": 12,
-      "signals": {
-        "problem": [
-          "broken"
-        ]
-      },
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: What are the best resources/examples for writing well?",
-      "url": "https://news.ycombinator.com/item?id=50820868",
-      "score": 12,
-      "signals": {
-        "problem": [
-          "hard to"
-        ]
-      },
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: I'm burned out",
-      "url": "https://news.ycombinator.com/item?id=50808749",
-      "score": 12,
-      "signals": {
-        "problem": [
-          "can't"
-        ]
-      },
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Stationary Waymos Do Not Supply Data To Google Maps Journey Times",
-      "url": "https://news.ycombinator.com/item?id=50866559",
-      "score": 12,
-      "signals": {
-        "problem": [
-          "can't"
-        ]
-      },
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
-      "url": "https://news.ycombinator.com/item?id=50795410",
-      "score": 10,
-      "signals": {},
-      "context_signals": [
-        "my email"
-      ],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: How do I make less mistakes?",
-      "url": "https://news.ycombinator.com/item?id=50808369",
+      "title": "Ask HN: What are you doing for home NAS?",
+      "url": "https://news.ycombinator.com/item?id=50889076",
       "score": 10,
       "signals": {
         "solution_search": [
-          "how do i"
+          "looking for"
         ]
       },
       "context_signals": [],
@@ -115,14 +105,24 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: How do you use LLMs to write code without losing your mental model?",
-      "url": "https://news.ycombinator.com/item?id=50879366",
+      "title": "Ask HN: Getting users from ChatGPT but almost none from Google. Why?",
+      "url": "https://news.ycombinator.com/item?id=50889263",
       "score": 8,
       "signals": {
         "repeat": [
-          "manually"
+          "every day"
         ]
       },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "score": 0,
+      "signals": {},
       "context_signals": [],
       "excluded": false,
       "potential_opportunity": false,
@@ -159,8 +159,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: How to measure what a token-saving tool saves?",
-      "url": "https://news.ycombinator.com/item?id=50874373",
+      "title": "Ask HN: What word to use for \"old\" agents now?",
+      "url": "https://news.ycombinator.com/item?id=50897772",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -179,8 +179,28 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: What are you working on without AI? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50883203",
+      "title": "Ask HN: What IDE are you using?",
+      "url": "https://news.ycombinator.com/item?id=50883318",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "The darkness is upon us",
+      "url": "https://news.ycombinator.com/item?id=50897912",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: How to measure what a token-saving tool saves?",
+      "url": "https://news.ycombinator.com/item?id=50874373",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -199,8 +219,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: What IDE are you using?",
-      "url": "https://news.ycombinator.com/item?id=50883318",
+      "title": "Ask HN: Alternatives to HashiCorp HCP Terraform",
+      "url": "https://news.ycombinator.com/item?id=50894546",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -219,8 +239,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
-      "url": "https://news.ycombinator.com/item?id=50879332",
+      "title": "Why can phone numbers be spoofed?",
+      "url": "https://news.ycombinator.com/item?id=50891476",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -229,8 +249,28 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Thank You HN: Six Years of Mathematics",
-      "url": "https://news.ycombinator.com/item?id=50798828",
+      "title": "Best AI Companies",
+      "url": "https://news.ycombinator.com/item?id=50891107",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Has anyone written a complex software system with Claude?",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: What is your AI coding setup now?",
+      "url": "https://news.ycombinator.com/item?id=50890166",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -249,36 +289,6 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Tell HN: Stripe closed our account, keeping $226k we added to Global Payouts",
-      "url": "https://news.ycombinator.com/item?id=50855370",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": true,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Would knowing the interview process upfront change where you apply?",
-      "url": "https://news.ycombinator.com/item?id=50869529",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
       "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
       "url": "https://news.ycombinator.com/item?id=50840177",
       "score": 0,
@@ -289,8 +299,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Programmers who learnt math later, how did you do it?",
-      "url": "https://news.ycombinator.com/item?id=50866101",
+      "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
+      "url": "https://news.ycombinator.com/item?id=50879332",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -299,8 +309,18 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Should I switch Cursor plans?",
-      "url": "https://news.ycombinator.com/item?id=50881090",
+      "title": "Tell HN: Stripe closed our account, keeping $226k we added to Global Payouts",
+      "url": "https://news.ycombinator.com/item?id=50855370",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": true,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Is there something going on with Meta's Prove You're Human?",
+      "url": "https://news.ycombinator.com/item?id=50886730",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -309,28 +329,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "One-shot fifteen minute game creation as an AI benchmark",
-      "url": "https://news.ycombinator.com/item?id=50864361",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Dark Mode for HN (Request)",
-      "url": "https://news.ycombinator.com/item?id=50856923",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Parents of HN, how do you guide your kids into digital life?",
-      "url": "https://news.ycombinator.com/item?id=50852567",
+      "title": "Ask HN: Would knowing the interview process upfront change where you apply?",
+      "url": "https://news.ycombinator.com/item?id=50869529",
       "score": 0,
       "signals": {},
       "context_signals": [],
