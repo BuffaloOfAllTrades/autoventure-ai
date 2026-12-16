@@ -1,5 +1,5 @@
 {
-  "analyzed_at": "2026-12-15T03:00:58.423434+00:00",
+  "analyzed_at": "2026-12-16T02:11:46.902623+00:00",
   "total_posts": 30,
   "opportunities": [],
   "all_results": [
@@ -35,6 +35,34 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "url": "https://news.ycombinator.com/item?id=50910683",
+      "score": 12,
+      "signals": {
+        "problem": [
+          "can't"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "The new ChatGPT unified usage rollout is a mess",
+      "url": "https://news.ycombinator.com/item?id=50906688",
+      "score": 12,
+      "signals": {
+        "problem": [
+          "broken"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
       "title": "Ask HN: Why is there no open, agent-native phone OS yet?",
       "url": "https://news.ycombinator.com/item?id=50889455",
       "score": 12,
@@ -49,40 +77,12 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: What piece of 20th century analog gear still outperforms digital repros?",
-      "url": "https://news.ycombinator.com/item?id=50889903",
-      "score": 12,
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "score": 10,
       "signals": {
-        "problem": [
-          "difficult"
-        ]
-      },
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Why are there no more unforgetable movies?",
-      "url": "https://news.ycombinator.com/item?id=50897668",
-      "score": 12,
-      "signals": {
-        "problem": [
-          "can't"
-        ]
-      },
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: What are your predictions for 2027?",
-      "url": "https://news.ycombinator.com/item?id=50878976",
-      "score": 12,
-      "signals": {
-        "problem": [
-          "struggle"
+        "solution_search": [
+          "how do i"
         ]
       },
       "context_signals": [],
@@ -105,12 +105,12 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Getting users from ChatGPT but almost none from Google. Why?",
-      "url": "https://news.ycombinator.com/item?id=50889263",
+      "title": "How to Disable Liquid Glass?",
+      "url": "https://news.ycombinator.com/item?id=50908268",
       "score": 8,
       "signals": {
         "repeat": [
-          "every day"
+          "constantly"
         ]
       },
       "context_signals": [],
@@ -119,8 +119,22 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "url": "https://news.ycombinator.com/item?id=50890747",
+      "title": "Trained continual learning model on laptop and approached GPT-2 Large on enwik-9",
+      "url": "https://news.ycombinator.com/item?id=50906813",
+      "score": 8,
+      "signals": {
+        "repeat": [
+          "constantly"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": "https://news.ycombinator.com/item?id=50908326",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -129,8 +143,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50880426",
+      "title": "Killed by OpenAI: Prism",
+      "url": "https://news.ycombinator.com/item?id=50910593",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -139,8 +153,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Best podcasts of 2026?",
-      "url": "https://news.ycombinator.com/item?id=50876124",
+      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50903238",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -159,8 +173,38 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: What word to use for \"old\" agents now?",
-      "url": "https://news.ycombinator.com/item?id=50897772",
+      "title": "Ask HN: Best podcasts of 2026?",
+      "url": "https://news.ycombinator.com/item?id=50876124",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Who's hiring more due to AI?",
+      "url": "https://news.ycombinator.com/item?id=50911750",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50880426",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -179,28 +223,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: What IDE are you using?",
-      "url": "https://news.ycombinator.com/item?id=50883318",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "The darkness is upon us",
-      "url": "https://news.ycombinator.com/item?id=50897912",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: How to measure what a token-saving tool saves?",
-      "url": "https://news.ycombinator.com/item?id=50874373",
+      "title": "Ethernet or WiFi",
+      "url": "https://news.ycombinator.com/item?id=50908804",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -219,8 +243,88 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Alternatives to HashiCorp HCP Terraform",
-      "url": "https://news.ycombinator.com/item?id=50894546",
+      "title": "Ask HN: What IDE are you using?",
+      "url": "https://news.ycombinator.com/item?id=50883318",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: How to measure what a token-saving tool saves?",
+      "url": "https://news.ycombinator.com/item?id=50874373",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: I'm tired of hearing about what AI will do. What have you done with it?",
+      "url": "https://news.ycombinator.com/item?id=50902355",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: AI to Solve Climate Change?",
+      "url": "https://news.ycombinator.com/item?id=50911396",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Could an LLM trained on pre-1626 data invent calculus?",
+      "url": "https://news.ycombinator.com/item?id=50906360",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: How many people do you know IRL that are smarter than you are?",
+      "url": "https://news.ycombinator.com/item?id=50905402",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Why do nations become hostile toward one another?",
+      "url": "https://news.ycombinator.com/item?id=50900205",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "The darkness is upon us",
+      "url": "https://news.ycombinator.com/item?id=50897912",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Profiting from Uber with GPS Spoofing",
+      "url": "https://news.ycombinator.com/item?id=50901056",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -231,106 +335,6 @@
     {
       "title": "Ask HN: How unsafe are old devices?",
       "url": "https://news.ycombinator.com/item?id=50869932",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Why can phone numbers be spoofed?",
-      "url": "https://news.ycombinator.com/item?id=50891476",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Best AI Companies",
-      "url": "https://news.ycombinator.com/item?id=50891107",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Has anyone written a complex software system with Claude?",
-      "url": "https://news.ycombinator.com/item?id=50876719",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: What is your AI coding setup now?",
-      "url": "https://news.ycombinator.com/item?id=50890166",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Tell HN: I Did Sales at Cursor, MongoDB, Rubrik – AMA",
-      "url": "https://news.ycombinator.com/item?id=50840629",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": true,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-      "url": "https://news.ycombinator.com/item?id=50840177",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
-      "url": "https://news.ycombinator.com/item?id=50879332",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Tell HN: Stripe closed our account, keeping $226k we added to Global Payouts",
-      "url": "https://news.ycombinator.com/item?id=50855370",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": true,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Is there something going on with Meta's Prove You're Human?",
-      "url": "https://news.ycombinator.com/item?id=50886730",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Would knowing the interview process upfront change where you apply?",
-      "url": "https://news.ycombinator.com/item?id=50869529",
       "score": 0,
       "signals": {},
       "context_signals": [],
