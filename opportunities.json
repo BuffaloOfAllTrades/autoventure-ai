@@ -1,5 +1,5 @@
 {
-  "analyzed_at": "2026-12-21T07:21:34.700814+00:00",
+  "analyzed_at": "2026-12-22T07:37:42.401545+00:00",
   "total_posts": 30,
   "opportunities": [],
   "all_results": [
@@ -24,8 +24,42 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "I though AI could build anything and I was happy to be wrong",
-      "url": "https://news.ycombinator.com/item?id=50984099",
+      "title": "Ask HN: Has anyone found a decent way of immortalising 'chats' alongside code?",
+      "url": "https://news.ycombinator.com/item?id=51002942",
+      "score": 40,
+      "signals": {
+        "problem": [
+          "difficult"
+        ],
+        "payment": [
+          "subscription"
+        ],
+        "repeat": [
+          "manually"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "score": 20,
+      "signals": {
+        "payment": [
+          "subscription"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: So, where is all the improvement?",
+      "url": "https://news.ycombinator.com/item?id=50993690",
       "score": 12,
       "signals": {
         "problem": [
@@ -38,12 +72,12 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Shoud softwares go headless now?",
-      "url": "https://news.ycombinator.com/item?id=50974475",
-      "score": 10,
+      "title": "I though AI could build anything and I was happy to be wrong",
+      "url": "https://news.ycombinator.com/item?id=50984099",
+      "score": 12,
       "signals": {
-        "solution_search": [
-          "looking for"
+        "problem": [
+          "can't"
         ]
       },
       "context_signals": [],
@@ -66,6 +100,26 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "My Instagram tech blog with over 60k followers was taken down by Meta",
+      "url": "https://news.ycombinator.com/item?id=51002839",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
       "title": "Ask HN: What are your predictions for 2027?",
       "url": "https://news.ycombinator.com/item?id=50977627",
       "score": 0,
@@ -76,18 +130,18 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-      "url": "https://news.ycombinator.com/item?id=50983558",
+      "title": "Tell HN: Google Search syndication hearing is on live now",
+      "url": "https://news.ycombinator.com/item?id=50997356",
       "score": 0,
       "signals": {},
       "context_signals": [],
-      "excluded": false,
+      "excluded": true,
       "potential_opportunity": false,
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Future of AI?",
-      "url": "https://news.ycombinator.com/item?id=50977135",
+      "title": "Ask HN: Does Levent Alpoge not have un-guardrailed Claude?",
+      "url": "https://news.ycombinator.com/item?id=51002170",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -106,8 +160,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "url": "https://news.ycombinator.com/item?id=50929628",
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "url": "https://news.ycombinator.com/item?id=50983558",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -118,6 +172,26 @@
     {
       "title": "Ask HN: Should HN have its own /meet page?",
       "url": "https://news.ycombinator.com/item?id=50950472",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: What does Anthropic think the world will be like post-singularity?",
+      "url": "https://news.ycombinator.com/item?id=51000157",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -140,8 +214,78 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "url": "https://news.ycombinator.com/item?id=50929628",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
       "title": "Ask HN: How can one help improve open models?",
       "url": "https://news.ycombinator.com/item?id=50960937",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: What Companies Are Explicitly Anti-Vibe-Coding?",
+      "url": "https://news.ycombinator.com/item?id=50994778",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Do you support guardrails on models helping do dangerous things?",
+      "url": "https://news.ycombinator.com/item?id=50998615",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Why don't ChatGPT and Claude have their own email service?",
+      "url": "https://news.ycombinator.com/item?id=50996332",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": true,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "HN Discuss: It seems that Claude's main export is guardrails",
+      "url": "https://news.ycombinator.com/item?id=50999055",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Should we open source our prompts instead of code at this point?",
+      "url": "https://news.ycombinator.com/item?id=50995296",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -170,28 +314,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "url": "https://news.ycombinator.com/item?id=50927980",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": true,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": true,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Do you notice any change in the quality of software around you?",
-      "url": "https://news.ycombinator.com/item?id=50934336",
+      "title": "Olivares AI, a Linux server for all your AI",
+      "url": "https://news.ycombinator.com/item?id=50991552",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -200,8 +324,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: How should I securely shred documents now?",
-      "url": "https://news.ycombinator.com/item?id=50939678",
+      "title": "Ask HN: What are criminals using for AI hacking?",
+      "url": "https://news.ycombinator.com/item?id=50998191",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -210,122 +334,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Is there any organization working on ensuring open intelligence?",
-      "url": "https://news.ycombinator.com/item?id=50981684",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Smartmouth – vocabulary practice as a swipe feed",
-      "url": "https://news.ycombinator.com/item?id=50980627",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
-      "url": "https://news.ycombinator.com/item?id=50936068",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Improve HN: Hide all AI-related posts (including this one)",
-      "url": "https://news.ycombinator.com/item?id=50970720",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
-      "url": "https://news.ycombinator.com/item?id=50933620",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: How has the ability to create games changed your gaming habits?",
-      "url": "https://news.ycombinator.com/item?id=50976023",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "PromptLayer AI provider API keys exposed and abused",
-      "url": "https://news.ycombinator.com/item?id=50975620",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Quantum Computing as a Future Career",
-      "url": "https://news.ycombinator.com/item?id=50975400",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "AI 10x acceleration in 2027. Why all that hype?",
-      "url": "https://news.ycombinator.com/item?id=50975324",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Tell HN: Experiment in untokenized models –. looking for volunteers",
-      "url": "https://news.ycombinator.com/item?id=50971546",
-      "score": 0,
-      "signals": {
-        "solution_search": [
-          "looking for"
-        ]
-      },
-      "context_signals": [],
-      "excluded": true,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Youtubers using AI to generate videos",
-      "url": "https://news.ycombinator.com/item?id=50958206",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Replacing Lost State of Flow",
-      "url": "https://news.ycombinator.com/item?id=50974067",
+      "title": "Ask HN: Best AI tools for red-teaming a website?",
+      "url": "https://news.ycombinator.com/item?id=50997985",
       "score": 0,
       "signals": {},
       "context_signals": [],
