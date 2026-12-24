@@ -1,8 +1,40 @@
 {
-  "analyzed_at": "2026-12-23T07:21:03.036248+00:00",
+  "analyzed_at": "2026-12-24T07:30:13.438056+00:00",
   "total_posts": 30,
   "opportunities": [],
   "all_results": [
+    {
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "score": 24,
+      "signals": {
+        "problem": [
+          "annoying",
+          "can't"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Books where one page holds what took you years to learn?",
+      "url": "https://news.ycombinator.com/item?id=51028704",
+      "score": 22,
+      "signals": {
+        "problem": [
+          "can't"
+        ],
+        "solution_search": [
+          "looking for"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
     {
       "title": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896",
@@ -46,8 +78,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "How long until CS professors start quitting?",
-      "url": "https://news.ycombinator.com/item?id=51017363",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
       "score": 12,
       "signals": {
         "problem": [
@@ -60,12 +92,26 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "score": 8,
+      "title": "Ask HN: Has anyone else had Codex capabilities arbitrarily restricted overnight?",
+      "url": "https://news.ycombinator.com/item?id=51033310",
+      "score": 12,
       "signals": {
-        "repeat": [
-          "repeatedly"
+        "problem": [
+          "can't"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "OpenAI also becomes unusable – what next?",
+      "url": "https://news.ycombinator.com/item?id=51025085",
+      "score": 12,
+      "signals": {
+        "problem": [
+          "can't"
         ]
       },
       "context_signals": [],
@@ -78,6 +124,40 @@
       "url": "https://news.ycombinator.com/item?id=51008888",
       "score": 0,
       "signals": {},
+      "context_signals": [],
+      "excluded": true,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": true,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Tell HN: You can't use Claude to improve your SaaS security",
+      "url": "https://news.ycombinator.com/item?id=51028412",
+      "score": 0,
+      "signals": {
+        "problem": [
+          "can't"
+        ]
+      },
       "context_signals": [],
       "excluded": true,
       "potential_opportunity": false,
@@ -104,8 +184,42 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "url": "https://news.ycombinator.com/item?id=51010756",
+      "title": "Ask HN: How are you staying sane with Agentic coding?",
+      "url": "https://news.ycombinator.com/item?id=51028081",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Tell HN: Claude is stopping my everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": true,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "score": 0,
+      "signals": {
+        "payment": [
+          "subscription"
+        ]
+      },
+      "context_signals": [],
+      "excluded": true,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: How did you promote your (side-)projects in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51031084",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -124,16 +238,6 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Who is still coding and why?",
-      "url": "https://news.ycombinator.com/item?id=51005488",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
       "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
       "url": "https://news.ycombinator.com/item?id=51000903",
       "score": 0,
@@ -144,8 +248,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Astra refuses to write code",
-      "url": "https://news.ycombinator.com/item?id=51004152",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -154,18 +258,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Is 2027 end of software engineering?",
-      "url": "https://news.ycombinator.com/item?id=51005825",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "[Ask HN] What does it mean to be a Tech Lead in the AI era?",
-      "url": "https://news.ycombinator.com/item?id=51017538",
+      "title": "Ask HN: Who is still coding and why?",
+      "url": "https://news.ycombinator.com/item?id=51005488",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -184,8 +278,18 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Tell HN: Google Search syndication hearing is on live now",
-      "url": "https://news.ycombinator.com/item?id=50997356",
+      "title": "Year end perspective: What does HN think of AI and Consequences?",
+      "url": "https://news.ycombinator.com/item?id=51032387",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Tell HN: MalwareBazaar changed their terms from CC0",
+      "url": "https://news.ycombinator.com/item?id=51032259",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -194,8 +298,28 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: AI Labs, are there adults in the room?",
-      "url": "https://news.ycombinator.com/item?id=51017485",
+      "title": "Ask HN: Have books become new Internet?",
+      "url": "https://news.ycombinator.com/item?id=51021634",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Astra refuses to write code",
+      "url": "https://news.ycombinator.com/item?id=51004152",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "url": "https://news.ycombinator.com/item?id=50950472",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -214,116 +338,12 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Should HN have its own /meet page?",
-      "url": "https://news.ycombinator.com/item?id=50950472",
+      "title": "Ask HN: What's an active local forum that you still check from time to time?",
+      "url": "https://news.ycombinator.com/item?id=51020527",
       "score": 0,
       "signals": {},
       "context_signals": [],
       "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Codeberg Unreachable?",
-      "url": "https://news.ycombinator.com/item?id=51012388",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Tell HN: Claude ends support for DSA and DH on January 4",
-      "url": "https://news.ycombinator.com/item?id=51016198",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": true,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Where do you run your self-hosted inference servers (DGX Station etc.)?",
-      "url": "https://news.ycombinator.com/item?id=51016029",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-      "url": "https://news.ycombinator.com/item?id=50983558",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: How can one help improve open models?",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "url": "https://news.ycombinator.com/item?id=50968901",
-      "score": 0,
-      "signals": {
-        "payment": [
-          "subscription"
-        ]
-      },
-      "context_signals": [],
-      "excluded": true,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Future of AI?",
-      "url": "https://news.ycombinator.com/item?id=50977135",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Claude can help AFTER you have been hacked",
-      "url": "https://news.ycombinator.com/item?id=51012807",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "url": "https://news.ycombinator.com/item?id=50929628",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Tell HN: Do not give feedback when eager guardrails are triggered",
-      "url": "https://news.ycombinator.com/item?id=51012350",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": true,
       "potential_opportunity": false,
       "assessment": "keyword-based lead; not validated demand"
     }
