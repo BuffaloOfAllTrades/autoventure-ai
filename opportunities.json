@@ -1,5 +1,5 @@
 {
-  "analyzed_at": "2026-12-24T07:30:13.438056+00:00",
+  "analyzed_at": "2026-12-25T07:44:47.459179+00:00",
   "total_posts": 30,
   "opportunities": [],
   "all_results": [
@@ -50,12 +50,40 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "score": 20,
+      "signals": {
+        "payment": [
+          "subscription"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
       "title": "I'm canceling my Anthropic Max subscription",
       "url": "https://news.ycombinator.com/item?id=51002983",
       "score": 20,
       "signals": {
         "payment": [
           "subscription"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Anyone here run A/B tests in physical stores?",
+      "url": "https://news.ycombinator.com/item?id=51018893",
+      "score": 12,
+      "signals": {
+        "problem": [
+          "can't"
         ]
       },
       "context_signals": [],
@@ -92,30 +120,22 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Has anyone else had Codex capabilities arbitrarily restricted overnight?",
-      "url": "https://news.ycombinator.com/item?id=51033310",
-      "score": 12,
-      "signals": {
-        "problem": [
-          "can't"
-        ]
-      },
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "score": 0,
+      "signals": {},
       "context_signals": [],
-      "excluded": false,
+      "excluded": true,
       "potential_opportunity": false,
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "OpenAI also becomes unusable – what next?",
-      "url": "https://news.ycombinator.com/item?id=51025085",
-      "score": 12,
-      "signals": {
-        "problem": [
-          "can't"
-        ]
-      },
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51044577",
+      "score": 0,
+      "signals": {},
       "context_signals": [],
-      "excluded": false,
+      "excluded": true,
       "potential_opportunity": false,
       "assessment": "keyword-based lead; not validated demand"
     },
@@ -130,6 +150,26 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
+      "title": "Ask HN: How on Earth do you begin to study for staff interviews?",
+      "url": "https://news.ycombinator.com/item?id=51046492",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Why is everyone suddenly building a web browser?",
+      "url": "https://news.ycombinator.com/item?id=51044812",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
       "title": "Ask HN: What is your experience with DeepSeek harness?",
       "url": "https://news.ycombinator.com/item?id=51021542",
       "score": 0,
@@ -140,8 +180,58 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51045530",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": true,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Best book you read in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51008021",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
       "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
       "url": "https://news.ycombinator.com/item?id=51027707",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": true,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Tell HN: Claude is stopping my everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -164,72 +254,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Best book you read in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51008021",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: How are you staying sane with Agentic coding?",
-      "url": "https://news.ycombinator.com/item?id=51028081",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Tell HN: Claude is stopping my everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": true,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Tell HN: Anthropic doesn't need you forever",
-      "url": "https://news.ycombinator.com/item?id=51025030",
-      "score": 0,
-      "signals": {
-        "payment": [
-          "subscription"
-        ]
-      },
-      "context_signals": [],
-      "excluded": true,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: How did you promote your (side-)projects in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51031084",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "url": "https://news.ycombinator.com/item?id=51004044",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -248,68 +274,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Who is still coding and why?",
-      "url": "https://news.ycombinator.com/item?id=51005488",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: What are your predictions for 2027?",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Year end perspective: What does HN think of AI and Consequences?",
-      "url": "https://news.ycombinator.com/item?id=51032387",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Tell HN: MalwareBazaar changed their terms from CC0",
-      "url": "https://news.ycombinator.com/item?id=51032259",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": true,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Have books become new Internet?",
-      "url": "https://news.ycombinator.com/item?id=51021634",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Astra refuses to write code",
-      "url": "https://news.ycombinator.com/item?id=51004152",
+      "title": "Ask HN: Tips to distribute AI agent product",
+      "url": "https://news.ycombinator.com/item?id=51045045",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -328,6 +294,16 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
+      "title": "Ask HN: Who is still coding and why?",
+      "url": "https://news.ycombinator.com/item?id=51005488",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "score": 0,
@@ -338,8 +314,28 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: What's an active local forum that you still check from time to time?",
-      "url": "https://news.ycombinator.com/item?id=51020527",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: How are you staying sane with Agentic coding?",
+      "url": "https://news.ycombinator.com/item?id=51028081",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Astra refuses to write code",
+      "url": "https://news.ycombinator.com/item?id=51004152",
       "score": 0,
       "signals": {},
       "context_signals": [],
