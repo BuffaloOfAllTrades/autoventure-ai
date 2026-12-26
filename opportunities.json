@@ -1,8 +1,25 @@
 {
-  "analyzed_at": "2026-12-25T07:44:47.459179+00:00",
+  "analyzed_at": "2026-12-26T07:22:14.192849+00:00",
   "total_posts": 30,
   "opportunities": [],
   "all_results": [
+    {
+      "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+      "url": "https://news.ycombinator.com/item?id=51053043",
+      "score": 30,
+      "signals": {
+        "solution_search": [
+          "looking for"
+        ],
+        "payment": [
+          "subscription"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
     {
       "title": "Warn HN: Vultr server down for 3 days, support unreachable",
       "url": "https://news.ycombinator.com/item?id=51031812",
@@ -11,6 +28,23 @@
         "problem": [
           "annoying",
           "can't"
+        ]
+      },
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: What 75 hard approved books do you recommend for 2027?",
+      "url": "https://news.ycombinator.com/item?id=51055389",
+      "score": 22,
+      "signals": {
+        "problem": [
+          "can't"
+        ],
+        "solution_search": [
+          "looking for"
         ]
       },
       "context_signals": [],
@@ -38,34 +72,6 @@
     {
       "title": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896",
-      "score": 20,
-      "signals": {
-        "payment": [
-          "subscription"
-        ]
-      },
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "url": "https://news.ycombinator.com/item?id=51039208",
-      "score": 20,
-      "signals": {
-        "payment": [
-          "subscription"
-        ]
-      },
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983",
       "score": 20,
       "signals": {
         "payment": [
@@ -106,12 +112,12 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "score": 12,
+      "title": "Are we going to change how we interact with computers?",
+      "url": "https://news.ycombinator.com/item?id=51051472",
+      "score": 8,
       "signals": {
-        "problem": [
-          "can't"
+        "repeat": [
+          "manually"
         ]
       },
       "context_signals": [],
@@ -120,18 +126,58 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
       "score": 0,
       "signals": {},
       "context_signals": [],
-      "excluded": true,
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Christmas HN Edition?",
+      "url": "https://news.ycombinator.com/item?id=51050983",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+      "url": "https://news.ycombinator.com/item?id=51050386",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Christmas bar should be red and white",
+      "url": "https://news.ycombinator.com/item?id=51056936",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
       "potential_opportunity": false,
       "assessment": "keyword-based lead; not validated demand"
     },
     {
       "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51044577",
+      "url": "https://news.ycombinator.com/item?id=51039205",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -150,8 +196,20 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: How on Earth do you begin to study for staff interviews?",
-      "url": "https://news.ycombinator.com/item?id=51046492",
+      "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+      "url": "https://news.ycombinator.com/item?id=51048950",
+      "score": 0,
+      "signals": {},
+      "context_signals": [
+        "my email"
+      ],
+      "excluded": true,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Non-AI YouTube creators focused on engineering, science, history, etc.",
+      "url": "https://news.ycombinator.com/item?id=51057259",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -160,8 +218,28 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Why is everyone suddenly building a web browser?",
-      "url": "https://news.ycombinator.com/item?id=51044812",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51044577",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": true,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: What would make you participate in an AI-at-home?",
+      "url": "https://news.ycombinator.com/item?id=51051232",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Best book you read in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51008021",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -180,18 +258,28 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51045530",
+      "title": "Ask HN: Why is everyone suddenly building a web browser?",
+      "url": "https://news.ycombinator.com/item?id=51044812",
       "score": 0,
       "signals": {},
       "context_signals": [],
-      "excluded": true,
+      "excluded": false,
       "potential_opportunity": false,
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Ask HN: Best book you read in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51008021",
+      "title": "Ask HN: How on Earth do you begin to study for staff interviews?",
+      "url": "https://news.ycombinator.com/item?id=51046492",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "url": "https://news.ycombinator.com/item?id=51052163",
       "score": 0,
       "signals": {},
       "context_signals": [],
@@ -210,12 +298,32 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
+      "title": "Ask HN: Which is your favorite math topic and book(s) that taught you the topic?",
+      "url": "https://news.ycombinator.com/item?id=51057709",
       "score": 0,
       "signals": {},
       "context_signals": [],
-      "excluded": true,
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "Ask HN: Do you believe Anthropic is honoring opt-outs?",
+      "url": "https://news.ycombinator.com/item?id=51057123",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
+      "potential_opportunity": false,
+      "assessment": "keyword-based lead; not validated demand"
+    },
+    {
+      "title": "When frontier models become smarter than us, are more instructions a handicap?",
+      "url": "https://news.ycombinator.com/item?id=51055495",
+      "score": 0,
+      "signals": {},
+      "context_signals": [],
+      "excluded": false,
       "potential_opportunity": false,
       "assessment": "keyword-based lead; not validated demand"
     },
@@ -230,112 +338,8 @@
       "assessment": "keyword-based lead; not validated demand"
     },
     {
-      "title": "Tell HN: Claude is stopping my everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": true,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Tell HN: You can't use Claude to improve your SaaS security",
-      "url": "https://news.ycombinator.com/item?id=51028412",
-      "score": 0,
-      "signals": {
-        "problem": [
-          "can't"
-        ]
-      },
-      "context_signals": [],
-      "excluded": true,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: What are your predictions for 2027?",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
       "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
       "url": "https://news.ycombinator.com/item?id=51000903",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Tips to distribute AI agent product",
-      "url": "https://news.ycombinator.com/item?id=51045045",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Should HN have its own /meet page?",
-      "url": "https://news.ycombinator.com/item?id=50950472",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Who is still coding and why?",
-      "url": "https://news.ycombinator.com/item?id=51005488",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": true,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Ask HN: How are you staying sane with Agentic coding?",
-      "url": "https://news.ycombinator.com/item?id=51028081",
-      "score": 0,
-      "signals": {},
-      "context_signals": [],
-      "excluded": false,
-      "potential_opportunity": false,
-      "assessment": "keyword-based lead; not validated demand"
-    },
-    {
-      "title": "Astra refuses to write code",
-      "url": "https://news.ycombinator.com/item?id=51004152",
       "score": 0,
       "signals": {},
       "context_signals": [],
